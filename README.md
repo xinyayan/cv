@@ -1,17 +1,14 @@
-# Minimalist CV
+# yanxy.xyz
 
-Simple web app that renders minimalist CV with print-friendly layout.
+Personal website of Xinya Yan: research, projects, experience and photography.
 
-Built with Next.js and shadcn/ui, deployed on Vercel.
+The homepage is a single static page, `public/index.html`. It is built in a separate local project and copied here with the full-size gallery photos in `public/assets/photos` and the link preview image `public/social.jpg`. `next.config.js` serves it at `/`. The Next.js app only provides the not-found page and the Vercel build.
 
-# Features
+## Update the site
 
-- Setup only takes a few minutes [single config file](./src/data/resume-data.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/ui, TailwindCss
-- Auto generated Layout
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+1. Rebuild the page in the local project (`node build.mjs`, then `node build.mjs --check`).
+2. Copy `Preview.html` to `public/index.html`. Copy any new or changed gallery photos from `assets/photos` to `public/assets/photos`, and `assets/meta/social.jpg` to `public/social.jpg`.
+3. Run `yarn build` and `yarn start`, then check http://localhost:3000.
+4. Commit and push to `main`. Vercel deploys `main` to production.
 
-# License
-
-[MIT](https://choosealicense.com/licenses/mit/)
+The original layout came from [BartoszJarocki/cv](https://github.com/BartoszJarocki/cv) (MIT). None of its code is used now.
